@@ -1,0 +1,10 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Docksmith local store and generated output
+.docksmith/
+
+# Temporary/editor noise
+.DS_Store
+Thumbs.db

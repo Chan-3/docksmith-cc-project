@@ -1,0 +1,6 @@
+FROM alpine:latest
+WORKDIR /app
+COPY message.txt /app/message.txt
+ENV APP_NAME=Docksmith
+RUN mkdir -p /app/data && echo ready > /app/data/status.txt
+CMD ["/bin/sh", "-lc", "echo Running $APP_NAME && cat /app/message.txt && cat /app/data/status.txt"]
